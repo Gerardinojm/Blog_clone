@@ -1,0 +1,10 @@
+{% extends '_base.html' %}
+
+{% block content %}
+    <article>
+        <h2>{{ article.title }}</h2>
+        <p>{{ article.content }}</p>
+        <p>strong>Autor:</strong> {{ article.author }}</p>
+        <p><strong>Fecha:</strong> {{ article.created_at }}</p>
+    </article>
+{% endblock content %}
