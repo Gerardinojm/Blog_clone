@@ -8,6 +8,9 @@
 <body>
     <header>
         <a href="{% url 'home' %}"><h1>Blog de animales domesticos</h1></a>
+        <div>
+            <a href="{% url 'article-create' %}">Crear artículo</a>
+        </div>
     </header>
 
     {% block content %}
